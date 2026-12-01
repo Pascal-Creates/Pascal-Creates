@@ -16,7 +16,7 @@ I'm interested in software development, technology and electronics.
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DEIN_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pascal-Creates&show_icons=true&theme=tokyonight)
 
 ### 🚀 Currently
 Learning, experimenting and building new things.
