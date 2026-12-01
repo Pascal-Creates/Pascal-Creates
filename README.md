@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**Pascal-Creates/Pascal-Creates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pascal! 👋
 
-Here are some ideas to get you started:
+I'm interested in software development, technology and electronics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Languages
+- Python
+- C
+- Dart / Flutter
+
+### 🔧 Interests
+- Software Engineering
+- Electronics & Digital Logic
+- Building Personal Projects
+- Learning New Technologies
+
+### 🚀 Currently
+Learning, experimenting and building new things.
